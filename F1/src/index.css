@@ -1,0 +1,103 @@
+body{
+    background-color: black;
+    margin:0px;
+    padding:0px;
+}
+.header{
+    display: flex;
+    align-items: center;
+}
+
+.title{
+    color:white;
+    margin-left:30px;
+    font-family: Orbitron, sans-serif;
+    transition: color 0.3s ease-in-out;
+}
+
+.logo{
+    width:100px;
+}
+
+.title:hover{
+    color:red;
+}
+
+.navbut:hover{
+    cursor:pointer;
+    background-color: red;
+    color: white;
+    border:red 2px solid;
+    border-radius:6px;
+}
+
+.navbut{
+    font-family: Orbitron, sans-serif;
+    border-radius: 4px;
+    margin:5px;
+    padding:10px;
+    transition: all 0.3s ease-in-out;
+    border:white 2px solid;
+}
+
+.navbar{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Content{
+    color:white;
+    background-color: black;
+    border: white 1px solid;
+    padding: 20px;
+    font-family: Orbitron, sans-serif;
+    transition: all 0.3s ease-in-out;
+    animation: fadein 0.5s ease-out forwards;
+}
+
+@keyframes fadein {
+    0%{
+        transform: translateY(30px);
+        opacity:0;
+    }
+    100%{
+        transform: translateY(0px);
+        opacity:1;
+    }
+}
+
+.Content:hover{
+    background-color: red;
+    color:white;
+    border: red 2px solid;
+}
+
+.container{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:60%;
+    margin:5px auto;
+}
+
+.active{
+    background-color:red;
+    color:white;
+    border: red 2px solid;
+}
+
+.carimg{
+    width:100%;
+    margin-top: 10px;
+    position: sticky;
+}
+
+.drivers{
+    color:white;
+    font-family: Orbitron, sans-serif;
+    transition: color 0.3s ease-in-out;
+    font-weight: 900;
+    justify-content: left;
+}
